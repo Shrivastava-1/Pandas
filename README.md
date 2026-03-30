@@ -15,7 +15,7 @@
     the dataset for further analysis.
 </p>
 
-<h2>🎯 Objectives</h2>
+<h2>🎯 Objectives.</h2>
 <ul>
     <li>Identify and handle missing values</li>
     <li>Remove duplicate records</li>
